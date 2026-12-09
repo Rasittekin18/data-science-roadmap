@@ -98,9 +98,11 @@ jupyter notebook Supermarket_Price_Analysis.ipynb
 ## 👨‍💻 Yazar
 
 **Raşit Tekin**  
-*Electronics Engineer \| AI & Data Science*  
+*AI & Machine Learning Engineer | Electronics Background*  
+- Web: [rasittekin.com](https://www.rasittekin.com/)  
+- LinkedIn: [linkedin.com/in/rasittekin](https://linkedin.com/in/rasittekin)  
 - GitHub: [@Rasittekin18](https://github.com/Rasittekin18)  
-- E-posta: [rasittekin18@gmail.com](mailto:rasittekin18@gmail.com)  
+- E-posta: [info@rasittekin.com](mailto:info@rasittekin.com)  
 - Konum: İstanbul, Türkiye
 
 ---
