@@ -7,6 +7,7 @@
 ![NumPy](https://img.shields.io/badge/NumPy-Scientific-013243?logo=numpy&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-Interactive%20Charts-3F4F75?logo=plotly&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-Statistical%20Plots-4c72b0)
+[![CI](https://github.com/Rasittekin18/data-science-roadmap/actions/workflows/ci.yml/badge.svg)](https://github.com/Rasittekin18/data-science-roadmap/actions/workflows/ci.yml)
 ![License](https://img.shields.io/badge/License-MIT-teal)
 
 <br/>
